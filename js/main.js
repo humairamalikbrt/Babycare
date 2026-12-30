@@ -133,6 +133,32 @@
     });
   }
 
+  /* ---------- Contact form ---------- */
+  var contactForm = document.getElementById("contact-form");
+  var contactMsg = document.getElementById("contact-msg");
+  if (contactForm && contactMsg) {
+    contactForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = contactForm.querySelector("#contact-name");
+      var email = contactForm.querySelector("#contact-email");
+      var validEmail = email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
+      contactMsg.classList.remove("success", "error");
+      if (!name || !name.value.trim()) {
+        contactMsg.textContent = "Please tell us your name.";
+        contactMsg.classList.add("error");
+        return;
+      }
+      if (!validEmail) {
+        contactMsg.textContent = "Please enter a valid email address.";
+        contactMsg.classList.add("error");
+        return;
+      }
+      contactMsg.textContent = "Thanks for reaching out, " + name.value.trim() + "! We'll reply soon.";
+      contactMsg.classList.add("success");
+      contactForm.reset();
+    });
+  }
+
   /* ---------- Footer year ---------- */
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
