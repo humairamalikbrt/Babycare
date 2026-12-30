@@ -62,3 +62,4 @@ Babycare/
 - Mobile navigation toggle
 - Email-validated newsletter & contact forms
 - Accessible markup, skip link, and reduced-motion support
+- **Power Shop** section with towel, relief medicine (with symptoms), and shampoo — priced in INR (₹)

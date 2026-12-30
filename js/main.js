@@ -93,10 +93,15 @@
   document.querySelectorAll(".add-btn").forEach(function (btn) {
     btn.addEventListener("click", function (e) {
       e.preventDefault();
-      var card = btn.closest(".product-card");
+      var card = btn.closest(".product-card, .power-card");
       var name = card ? card.getAttribute("data-name") : "Item";
+      var price = card ? card.getAttribute("data-price") : null;
       updateCartBadge();
-      showToast("Added " + name + " to cart");
+      if (price) {
+        showToast("Added " + name + " to cart · ₹" + price);
+      } else {
+        showToast("Added " + name + " to cart");
+      }
     });
   });
 
