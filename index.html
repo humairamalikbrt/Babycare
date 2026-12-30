@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Little Nest — gentle, dermatologist-tested baby care made with safe, natural ingredients for your baby's first years." />
+  <title>Little Nest · Gentle Baby Care, Made With Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Little Nest home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <path d="M4 17c4-6 10-6 14 0s10 6 14 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="16" cy="9" r="4" stroke="currentColor" stroke-width="2.4"/>
+            <path d="M16 13v3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Little&nbsp;Nest</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#care">Care</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#guides">Parenting Guides</a></li>
+          <li><a href="#story">Our Story</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Cart" id="cart-btn">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14l-1.5 11a2 2 0 0 1-2 1.7H8.5a2 2 0 0 1-2-1.7L5 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-count" id="cart-count" hidden>0</span>
+        </button>
+        <a href="#care" class="btn btn-primary btn-sm header-cta">Shop Care</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <ul>
+        <li><a href="#care">Care</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#guides">Parenting Guides</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Gentle from day one</span>
+          <h1>Care that feels like a <em>soft embrace</em> for your baby.</h1>
+          <p class="lede">
+            Dermatologist-tested, naturally derived formulas made for delicate skin —
+            free from harsh chemicals, and crafted with nothing but gentleness in mind.
+          </p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary">Explore Products</a>
+            <a href="#story" class="btn btn-ghost">Our Story</a>
+          </div>
+          <ul class="hero-badges" aria-label="Why parents choose us">
+            <li><span aria-hidden="true">✓</span> No parabens, phthalates or dyes</li>
+            <li><span aria-hidden="true">✓</span> Pediatrician approved</li>
+            <li><span aria-hidden="true">✓</span> Cruelty-free</li>
+          </ul>
+        </div>
+        <div class="hero-media reveal">
+          <img src="assets/hero.jpg" alt="A mother gently holding her baby in a sunlit nursery" width="720" height="840" fetchpriority="high" />
+          <div class="hero-card" aria-hidden="true">
+            <strong>10,000+</strong>
+            <span>happy families</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST BAR ============ -->
+    <section class="trust-bar">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-ico" aria-hidden="true">🌿</span>
+          <h3>Naturally Derived</h3>
+          <p>Plant-based, responsibly sourced ingredients.</p>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ico" aria-hidden="true">🧪</span>
+          <h3>Dermatologist Tested</h3>
+          <p>Formulated for sensitive skin, every batch.</p>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ico" aria-hidden="true">🐰</span>
+          <h3>Never Tested on Animals</h3>
+          <p>Leaping Bunny certified, always.</p>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ico" aria-hidden="true">📦</span>
+          <h3>Plastic-Neutral Delivery</h3>
+          <p>Carbon-offset shipping to your door.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CARE CATEGORIES ============ -->
+    <section class="care" id="care">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What we care for</span>
+          <h2>Complete care, stage by stage</h2>
+          <p>From the first bath to the wobbly first steps, find gentle routines designed around every moment of your baby's growth.</p>
+        </div>
+
+        <div class="care-grid">
+          <a href="#products" class="care-card reveal" style="--i:0">
+            <div class="care-img"><img src="assets/guide-skin.jpg" alt="Applying lotion to a baby's cheek" loading="lazy" width="600" height="420"/></div>
+            <div class="care-body">
+              <h3>Skin &amp; Bath</h3>
+              <p>Mild washes, nourishing lotions and calming balms for happy, hydrated skin.</p>
+              <span class="care-link">Shop skin care →</span>
+            </div>
+          </a>
+          <a href="#products" class="care-card reveal" style="--i:1">
+            <div class="care-img"><img src="assets/guide-sleep.jpg" alt="A baby sleeping in a crib" loading="lazy" width="600" height="420"/></div>
+            <div class="care-body">
+              <h3>Sleep &amp; Snuggle</h3>
+              <p>Breathable swaddles and soft bedding for peaceful, restful nights.</p>
+              <span class="care-link">Shop sleep →</span>
+            </div>
+          </a>
+          <a href="#products" class="care-card reveal" style="--i:2">
+            <div class="care-img"><img src="assets/guide-bath.jpg" alt="A baby enjoying bath time" loading="lazy" width="600" height="420"/></div>
+            <div class="care-body">
+              <h3>Daily Routines</h3>
+              <p>Thoughtful routines and gentle tools for every part of the day.</p>
+              <span class="care-link">Shop routines →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Loved by parents</span>
+          <h2>Our most-loved products</h2>
+          <p>A curated set of essentials, each formulated with care and rigorously tested for the gentlest touch.</p>
+        </div>
+
+        <div class="product-grid">
+
+          <article class="product-card reveal" style="--i:0" data-name="Hydrating Baby Lotion" data-price="18" data-img="assets/product-lotion.jpg">
+            <div class="product-img"><img src="assets/product-lotion.jpg" alt="Hydrating Baby Lotion" loading="lazy" width="500" height="500"/>
+              <span class="tag">Best seller</span>
+            </div>
+            <div class="product-body">
+              <h3>Hydrating Baby Lotion</h3>
+              <p>24-hour moisture with colloidal oatmeal for soft, supple skin.</p>
+              <div class="product-foot">
+                <span class="price">$18</span>
+                <button class="btn btn-primary btn-sm add-btn" type="button">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--i:1" data-name="Gentle Baby Wash" data-price="14" data-img="assets/product-wash.jpg">
+            <div class="product-img"><img src="assets/product-wash.jpg" alt="Gentle Baby Wash" loading="lazy" width="500" height="500"/>
+              <span class="tag tag-alt">New</span>
+            </div>
+            <div class="product-body">
+              <h3>Gentle Baby Wash</h3>
+              <p>A tear-free, soap-free cleanser that leaves skin clean, not tight.</p>
+              <div class="product-foot">
+                <span class="price">$14</span>
+                <button class="btn btn-primary btn-sm add-btn" type="button">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--i:2" data-name="Calming Diaper Balm" data-price="16" data-img="assets/product-balm.jpg">
+            <div class="product-img"><img src="assets/product-balm.jpg" alt="Calming Diaper Balm" loading="lazy" width="500" height="500"/>
+            </div>
+            <div class="product-body">
+              <h3>Calming Diaper Balm</h3>
+              <p>Zinc-rich balm that soothes and protects with every change.</p>
+              <div class="product-foot">
+                <span class="price">$16</span>
+                <button class="btn btn-primary btn-sm add-btn" type="button">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--i:3" data-name="Organic Muslin Swaddle" data-price="24" data-img="assets/product-swaddle.jpg">
+            <div class="product-img"><img src="assets/product-swaddle.jpg" alt="Organic Muslin Swaddle" loading="lazy" width="500" height="500"/>
+              <span class="tag">Eco</span>
+            </div>
+            <div class="product-body">
+              <h3>Organic Muslin Swaddle</h3>
+              <p>Breathable, GOTS-certified cotton for cozy, safe sleep.</p>
+              <div class="product-foot">
+                <span class="price">$24</span>
+                <button class="btn btn-primary btn-sm add-btn" type="button">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="section-foot reveal">
+          <a href="#care" class="btn btn-ghost">View all products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GUIDES ============ -->
+    <section class="guides" id="guides">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">For every stage</span>
+          <h2>Parenting guides from our experts</h2>
+          <p>Practical, gentle wisdom from pediatricians and parenting educators — read it whenever you need a little guidance.</p>
+        </div>
+
+        <div class="guide-grid">
+          <article class="guide-card reveal" style="--i:0">
+            <div class="guide-img"><img src="assets/guide-bath.jpg" alt="A calm baby bath time" loading="lazy" width="600" height="380"/></div>
+            <div class="guide-body">
+              <span class="guide-meta">Bath time · 6 min read</span>
+              <h3>A calming first bath, step by step</h3>
+              <p>Water temperature, gentle technique and a routine that turns bath time into a soothing ritual.</p>
+              <a href="#guides" class="guide-link">Read guide →</a>
+            </div>
+          </article>
+          <article class="guide-card reveal" style="--i:1">
+            <div class="guide-img"><img src="assets/guide-sleep.jpg" alt="A baby sleeping peacefully" loading="lazy" width="600" height="380"/></div>
+            <div class="guide-body">
+              <span class="guide-meta">Sleep · 8 min read</span>
+              <h3>Building healthy sleep habits</h3>
+              <p>Gentle routines and sleep-safe practices that support rest for the whole family.</p>
+              <a href="#guides" class="guide-link">Read guide →</a>
+            </div>
+          </article>
+          <article class="guide-card reveal" style="--i:2">
+            <div class="guide-img"><img src="assets/guide-skin.jpg" alt="Soothing a baby's skin" loading="lazy" width="600" height="380"/></div>
+            <div class="guide-body">
+              <span class="guide-meta">Skin · 5 min read</span>
+              <h3>Soothing sensitive skin naturally</h3>
+              <p>How to read your baby's skin, spot irritation early, and choose the right products.</p>
+              <a href="#guides" class="guide-link">Read guide →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section class="story" id="story">
+      <div class="container story-inner">
+        <div class="story-media reveal">
+          <img src="assets/story.jpg" alt="A baby's hand wrapping around a finger" loading="lazy" width="640" height="760" />
+        </div>
+        <div class="story-copy reveal">
+          <span class="eyebrow">Our story</span>
+          <h2>Born from a simple promise</h2>
+          <p>
+            Little Nest began in a small kitchen with one belief: that babies deserve care as
+            gentle as a parent's touch. Every product we make is developed with pediatric
+            experts, tested on real families, and refined until it meets our own standard —
+            the standard we'd hold for our own little ones.
+          </p>
+          <p>
+            No unnecessary ingredients, no shortcuts, no compromise. Just thoughtfully made
+            care, delivered with love.
+          </p>
+          <div class="story-stats">
+            <div><strong>2018</strong><span>Founded</span></div>
+            <div><strong>40+</strong><span>Products</span></div>
+            <div><strong>10,000+</strong><span>Families</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">From parents</span>
+          <h2>Trusted in homes everywhere</h2>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial reveal" style="--i:0">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“My baby's skin has never looked better. The lotion absorbs instantly and the scent is subtle and lovely.”</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">A</span> Aisha R. · Parent of a 4-month-old</figcaption>
+          </figure>
+          <figure class="testimonial reveal" style="--i:1">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“The diaper balm cleared up irritation within days. It's the only brand I trust for nightly changes.”</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">M</span> Marcus L. · Parent of a 1-year-old</figcaption>
+          </figure>
+          <figure class="testimonial reveal" style="--i:2">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Gentle, honest, and actually works. This is the first baby brand that felt thoughtful from start to finish.”</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">P</span> Priya S. · Parent of a newborn</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="newsletter">
+      <div class="container newsletter-inner reveal">
+        <div class="newsletter-copy">
+          <span class="eyebrow eyebrow-light">Join the nest</span>
+          <h2>Parenting tips, gentle care &amp; little gifts</h2>
+          <p>Get seasonal guides and exclusive offers, straight to your inbox. No spam — just helpful, loving content.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <div class="input-row">
+            <input type="email" id="newsletter-email" name="email" placeholder="Your email address" aria-label="Email address" required />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </div>
+          <p class="form-msg" id="newsletter-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+              <path d="M4 17c4-6 10-6 14 0s10 6 14 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="16" cy="9" r="4" stroke="currentColor" stroke-width="2.4"/>
+              <path d="M16 13v3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">Little&nbsp;Nest</span>
+        </a>
+        <p>Gentle baby care, made with love. Supporting every family's beautiful beginning.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Shop">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#products">Skin &amp; Bath</a></li>
+          <li><a href="#products">Sleep &amp; Snuggle</a></li>
+          <li><a href="#products">Daily Routines</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Company">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="#care">Care</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Support">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#contact">Shipping &amp; Returns</a></li>
+          <li><a href="#contact">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Little Nest Baby Care. Made with love for tiny ones.</p>
+      <div class="socials" aria-label="Social links">
+        <a href="#top" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#top" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M14 9h3V6h-3c-2 0-3 1.5-3 3v2H8v3h3v7h3v-7h2.5l.5-3H14V9.5c0-.5.3-.5.5-.5Z"/></svg></a>
+        <a href="#top" aria-label="Pinterest"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.7 1.3 1.5 0 .9-.6 2.2-.9 3.5-.2 1 .5 1.9 1.6 1.9 1.9 0 3.2-2.4 3.2-5.3 0-2.2-1.5-3.8-4.3-3.8a4.9 4.9 0 0 0-5.1 4.9c0 1 .4 1.7.9 2.2.2.2.2.3.1.6l-.2.8c-.1.3-.3.4-.6.2-1.2-.5-1.9-2.2-1.9-3.8 0-3 2.1-5.9 6.2-5.9 3.2 0 5.4 2.3 5.4 5.2 0 3.3-2 5.8-4.9 5.8-1 0-1.9-.5-2.2-1.1l-.6 2.4c-.2.8-.7 1.7-1 2.3A10 10 0 1 0 12 2Z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ CART TOAST ============ -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-ico" aria-hidden="true">✓</span>
+    <span id="toast-text">Added to cart</span>
+  </div>
+
+  <!-- Back to top -->
+  <a href="#top" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
