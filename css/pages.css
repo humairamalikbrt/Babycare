@@ -86,6 +86,62 @@
   content: "✓"; color: var(--sage-deep); font-weight: 800; flex-shrink: 0;
 }
 
+/* ---------- Developer page: signature ---------- */
+.dev-signature-wrap { padding-bottom: 30px; }
+.dev-signature {
+  display: flex; align-items: center; gap: 26px;
+  max-width: 720px; margin: 0 auto;
+  padding: 32px 36px; border-radius: var(--r-xl);
+  background: linear-gradient(135deg, var(--brown) 0%, #564639 100%);
+  color: var(--surface-2);
+  box-shadow: var(--shadow-lg);
+  position: relative; overflow: hidden;
+}
+.dev-signature::after {
+  content: ""; position: absolute; right: -60px; top: -60px;
+  width: 220px; height: 220px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(232,177,90,0.32), transparent 70%);
+}
+.dev-avatar {
+  display: grid; place-items: center; width: 68px; height: 68px; border-radius: 22px;
+  font-family: var(--font-display); font-size: 2rem; font-weight: 600; color: #fff;
+  background: linear-gradient(135deg, var(--coral), var(--peach-deep));
+  box-shadow: 0 12px 28px rgba(224, 122, 95, 0.45);
+  flex-shrink: 0; position: relative; z-index: 1;
+}
+.dev-signature-text { position: relative; z-index: 1; }
+.dev-name {
+  display: block; font-family: var(--font-display); font-size: 1.7rem; font-weight: 600;
+  color: #fff; margin-bottom: 6px; letter-spacing: -0.02em;
+}
+.dev-signature-text p { margin: 0; color: rgba(255,255,255,0.82); font-size: 0.95rem; }
+
+/* ---------- Developer page: bento focus grid ---------- */
+.dev-bento {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px;
+}
+.dev-card {
+  padding: 30px 28px; border-radius: var(--r-xl);
+  background: var(--glass); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-brd); box-shadow: var(--shadow-sm);
+  transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
+}
+.dev-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+.dev-card-feature { grid-column: span 2; grid-row: span 1; }
+.dev-card-ico {
+  display: grid; place-items: center; width: 52px; height: 52px; border-radius: 16px;
+  font-size: 1.5rem; margin-bottom: 18px;
+  background: linear-gradient(135deg, rgba(247,207,182,0.7), rgba(182,203,176,0.45));
+}
+.dev-card-feature .dev-card-ico {
+  background: linear-gradient(135deg, var(--coral), var(--peach-deep));
+  box-shadow: 0 10px 24px rgba(224, 122, 95, 0.3);
+}
+.dev-card h3 { font-size: 1.2rem; color: var(--brown); margin-bottom: 8px; }
+.dev-card-feature h3 { font-size: 1.5rem; }
+.dev-card p { font-size: 0.92rem; color: var(--brown-soft); margin: 0; }
+.dev-card-feature p { font-size: 1rem; max-width: 460px; }
+
 /* ---------- Contact form ---------- */
 .contact-card {
   max-width: 640px;
@@ -143,13 +199,17 @@
 .about-card a { color: var(--coral); font-weight: 700; }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 860px) {
+@media (max-width: 900px) {
   .page-grid { grid-template-columns: 1fr; gap: 32px; }
+  .dev-bento { grid-template-columns: repeat(2, 1fr); }
+  .dev-card-feature { grid-column: span 2; }
 }
 @media (max-width: 720px) {
   .page-hero { padding: 44px 0 36px; }
   .page-section { padding: 38px 0; }
+  .dev-signature { flex-direction: column; text-align: center; gap: 18px; padding: 30px 24px; }
+  .dev-bento { grid-template-columns: 1fr; }
+  .dev-card-feature { grid-column: span 1; }
   .contact-card, .about-card { padding: 30px 24px; }
   .about-values { grid-template-columns: 1fr; }
-  .code-block { padding: 18px; font-size: 0.8rem; }
 }
