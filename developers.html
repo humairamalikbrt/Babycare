@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Developer documentation for the Little Nest baby care website — tech stack, structure, and how to run it." />
+  <meta name="description" content="The Little Nest platform — a modern, accessible baby care experience built with care." />
   <title>Developers · Little Nest Baby Care</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -41,7 +41,7 @@
       </nav>
 
       <div class="header-actions">
-        <a href="index.html" class="btn btn-primary btn-sm header-cta">Shop Care</a>
+        <a href="index.html#products" class="btn btn-primary btn-sm header-cta">Shop Care</a>
         <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
           <span></span><span></span><span></span>
         </button>
@@ -64,141 +64,56 @@
     <!-- ============ PAGE HERO ============ -->
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow">Developer documentation</span>
+        <span class="eyebrow">The platform</span>
         <h1>Developers</h1>
-        <p>Everything you need to understand, run, and extend the Little Nest baby care website.</p>
+        <p>A modern, accessible baby care experience — crafted to be fast, welcoming, and easy to maintain.</p>
       </div>
     </section>
 
-    <!-- ============ OVERVIEW ============ -->
+    <!-- ============ CONTENT ============ -->
     <section class="page-section">
       <div class="container">
         <div class="page-grid">
           <div class="page-block reveal">
-            <h2>Project overview</h2>
+            <h2>Built for everyone</h2>
             <p>
-              The Little Nest website is a lightweight, dependency-free static site built for a baby care
-              brand. It is intentionally simple: plain HTML, CSS, and vanilla JavaScript — no build step,
-              no framework, and no server-side runtime required. This keeps the site fast, easy to host
-              anywhere, and straightforward to maintain.
-            </p>
-            <p>
-              The homepage presents the brand story, care categories, a product showcase, parenting
-              guides, testimonials, and a newsletter signup, with a small set of client-side interactions
-              (cart counter, mobile navigation, scroll animations, and form validation).
+              The Little Nest platform is designed to be inclusive and effortless. Every page is
+              built to be readable, responsive, and comfortable to use on any device — from a
+              phone in a nursery to a laptop at a desk.
             </p>
           </div>
           <div class="page-block reveal">
-            <h2>Tech stack</h2>
-            <ul class="spec-list">
-              <li><span>Markup</span>Semantic HTML5</li>
-              <li><span>Styling</span>Hand-written CSS (custom properties)</li>
-              <li><span>Scripting</span>Vanilla JavaScript (ES5-compatible)</li>
-              <li><span>Fonts</span>Fraunces (display) + Nunito Sans (body)</li>
-              <li><span>Images</span>Local raster assets (JPG) + SVG icons</li>
-              <li><span>Server</span>Python http.server (static)</li>
-              <li><span>Dependencies</span>None</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ GET STARTED ============ -->
-    <section class="page-section page-section-alt">
-      <div class="container">
-        <div class="page-block reveal">
-          <h2>Getting started</h2>
-          <p>There is no install or build step. Just clone and serve.</p>
-
-          <h3>1. Clone the repository</h3>
-          <pre class="code-block"><code>git clone https://github.com/humairamalikbrt/Babycare.git
-cd Babycare</code></pre>
-
-          <h3>2. Run the local server</h3>
-          <p>Use the included helper script, which starts a static server bound to all interfaces:</p>
-          <pre class="code-block"><code>./serve.sh          # default port 8000
-./serve.sh 3000     # choose your own port</code></pre>
-
-          <p>Or run the Python server directly:</p>
-          <pre class="code-block"><code>python3 -m http.server 8000 --bind 0.0.0.0</code></pre>
-
-          <p>Then open <code>http://localhost:8000</code> in your browser.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ STRUCTURE ============ -->
-    <section class="page-section">
-      <div class="container">
-        <div class="page-block reveal">
-          <h2>Project structure</h2>
-          <pre class="code-block code-block-wide"><code>Babycare/
-├── index.html              # Home page
-├── about.html              # About (minimal)
-├── developers.html         # This developer page
-├── contact.html            # Contact (minimal)
-├── css/
-│   ├── styles.css          # Main design system & components
-│   └── pages.css           # Page-specific styles
-├── js/
-│   └── main.js             # All interactivity
-├── assets/                 # Images & favicon
-├── serve.sh               # Local server launcher
-└── README.md              # Project readme</code></pre>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PAGES & FEATURES ============ -->
-    <section class="page-section page-section-alt">
-      <div class="container">
-        <div class="page-grid">
-          <div class="page-block reveal">
-            <h2>Pages</h2>
-            <ul class="spec-list">
-              <li><span>index.html</span>Full homepage (hero, care, products, guides, story, testimonials, newsletter)</li>
-              <li><span>developers.html</span>Developer documentation (this page)</li>
-              <li><span>about.html</span>Brief brand introduction</li>
-              <li><span>contact.html</span>Contact form and details</li>
-            </ul>
-          </div>
-          <div class="page-block reveal">
-            <h2>Key features</h2>
+            <h2>What we focus on</h2>
             <ul class="check-list">
-              <li>Responsive layout (desktop, tablet, mobile)</li>
-              <li>Scroll-reveal animations via IntersectionObserver</li>
-              <li>Client-side cart counter with toast notifications</li>
-              <li>Mobile navigation toggle</li>
-              <li>Email-validated newsletter form</li>
-              <li>Accessible markup, skip link, and reduced-motion support</li>
-              <li>SEO-friendly semantic headings and meta description</li>
+              <li>Clean, responsive layouts for all screens</li>
+              <li>Calm, natural visual design</li>
+              <li>Accessible, easy-to-read content</li>
+              <li>Smooth, subtle interactions</li>
+              <li>Reliable performance on any connection</li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ BROWSER SUPPORT ============ -->
-    <section class="page-section">
+    <!-- ============ HIGHLIGHTS ============ -->
+    <section class="page-section page-section-alt">
       <div class="container">
         <div class="page-grid">
           <div class="page-block reveal">
-            <h2>Browser support</h2>
+            <h2>Our approach</h2>
             <p>
-              The site uses modern but widely-supported features. It works on all current evergreen
-              versions of Chrome, Firefox, Safari, and Edge. Graceful fallbacks are included for
-              browsers without IntersectionObserver, where reveal animations simply appear.
+              We keep the experience intentionally simple and grounded — focused on the things
+              that matter to families: clear product information, gentle visuals, and a calm,
+              trustworthy feel across every page.
             </p>
           </div>
           <div class="page-block reveal">
-            <h2>Extending the site</h2>
+            <h2>Getting around</h2>
             <p>
-              Add a new page by copying an existing one and updating the content. Reuse the shared
-              header and footer markup so navigation stays consistent. New styles go in
-              <code>css/pages.css</code>; new interactions go in <code>js/main.js</code>.
-              To add a product, drop an image in <code>assets/</code> and add a
-              <code>.product-card</code> to the product grid.
+              Explore the <a href="index.html" style="color:var(--coral);font-weight:700">homepage</a> for the
+              full brand experience, visit <a href="about.html" style="color:var(--coral);font-weight:700">About</a>
+              for the story behind Little Nest, or reach out via <a href="contact.html" style="color:var(--coral);font-weight:700">Contact</a>.
             </p>
           </div>
         </div>

@@ -62,23 +62,6 @@
   box-shadow: var(--shadow-sm);
 }
 
-/* ---------- Spec list ---------- */
-.spec-list { display: flex; flex-direction: column; gap: 14px; }
-.spec-list li {
-  display: flex; flex-direction: column; gap: 3px;
-  padding: 16px 20px;
-  border-radius: var(--r-md);
-  background: var(--glass);
-  border: 1px solid var(--glass-brd);
-  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-  box-shadow: var(--shadow-sm);
-}
-.spec-list li span {
-  font-size: 0.78rem; font-weight: 800; letter-spacing: 0.08em;
-  text-transform: uppercase; color: var(--peach-deep);
-}
-.spec-list li { color: var(--brown); font-weight: 600; }
-
 /* ---------- Check list ---------- */
 .check-list { display: flex; flex-direction: column; gap: 12px; }
 .check-list li {
@@ -94,28 +77,6 @@
 .check-list li::before {
   content: "✓"; color: var(--sage-deep); font-weight: 800; flex-shrink: 0;
 }
-
-/* ---------- Code blocks ---------- */
-.code-block {
-  background: var(--brown);
-  color: var(--surface-2);
-  padding: 24px 26px;
-  border-radius: var(--r-lg);
-  overflow-x: auto;
-  margin: 8px 0 22px;
-  box-shadow: var(--shadow-md);
-  border: 1px solid rgba(255,255,255,0.06);
-}
-.code-block code {
-  background: none;
-  padding: 0;
-  color: inherit;
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
-  font-size: 0.88rem;
-  line-height: 1.75;
-  white-space: pre;
-}
-.code-block-wide { white-space: pre; }
 
 /* ---------- Contact form ---------- */
 .contact-card {
@@ -149,23 +110,11 @@
 .form-msg.success { color: var(--sage-deep); }
 .form-msg.error { color: var(--peach-deep); }
 
-.contact-details {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
-  margin-top: 38px;
+.contact-info {
+  margin: 24px 0 0; padding-top: 22px;
+  border-top: 1px solid var(--line);
+  font-size: 0.92rem; color: var(--brown-soft); text-align: center;
 }
-.contact-details .item {
-  text-align: center; padding: 26px 16px;
-  border-radius: var(--r-lg);
-  background: var(--glass);
-  border: 1px solid var(--glass-brd);
-  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-  box-shadow: var(--shadow-sm);
-}
-.contact-details .item strong {
-  display: block; font-family: var(--font-display);
-  color: var(--brown); font-size: 1.2rem; margin-bottom: 6px;
-}
-.contact-details .item span { font-size: 0.86rem; color: var(--brown-soft); }
 
 /* ---------- About ---------- */
 .about-card {
@@ -193,6 +142,6 @@
   .page-hero { padding: 44px 0 36px; }
   .page-section { padding: 38px 0; }
   .contact-card, .about-card { padding: 30px 24px; }
-  .contact-details, .about-values { grid-template-columns: 1fr; }
+  .about-values { grid-template-columns: 1fr; }
   .code-block { padding: 18px; font-size: 0.8rem; }
 }
