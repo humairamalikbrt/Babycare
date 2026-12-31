@@ -14,6 +14,14 @@
   margin-bottom: 18px;
   letter-spacing: -0.03em;
 }
+.page-hero h1 em {
+  font-style: italic;
+  font-weight: 500;
+  background: linear-gradient(120deg, var(--peach-deep), var(--coral));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
 .page-hero p {
   max-width: 600px;
   margin: 0 auto;
